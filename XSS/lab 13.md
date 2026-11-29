@@ -3,7 +3,6 @@
 Clicked a blog post and commented on it .
 
 #### 📤 Request
-
 ```http
 POST /post/comment HTTP/2
 Host: 0a830041035b54038094a323000300e3.web-security-academy.net
@@ -26,6 +25,14 @@ Te: trailers
 
 csrf=0qiSUrRXxjZ5zovfWAXqs5ugeYH7vETB&postId=5&comment=very+useful&name=harry&email=harry%40gamil.com&website=http%3A%2F%2Fabc123
 ```
+**This is how it stores:**
+
+<img width="800" height="700" alt="first-comment" src="https://github.com/user-attachments/assets/77923c9d-eb48-4990-a759-45b19d502efb" />
+
+---
+
+**Got the code from here:**
+<img width="1920" height="836" alt="js-code" src="https://github.com/user-attachments/assets/5db3fead-1dfd-4cc6-a31f-c18ed5522696" />
 
 Found the vulnerable code . Here it encodes angle brackets and then again decodes it and shows the `<>`.
 
@@ -38,9 +45,12 @@ function escapeHTML(html) {
 
 [...Remaining are omitted...]
 ```
-Now I tried comment as `<><script>alert(1)</script>` but the script don't run as `innerHTML` don't parses the `<script>` .
 
+---
 
+Now I tried comment as `<><script>alert(1)</script>` but the payload failed , as `innerHTML` don't parses the `<script>` .
+
+<img width="800" height="700" alt="second-comment" src="https://github.com/user-attachments/assets/ebcaf1cd-3d6c-40f1-91c6-95298e409659" />
 
 ### THE VULNERABLE CODE
 ```js
