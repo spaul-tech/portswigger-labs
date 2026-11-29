@@ -82,3 +82,4 @@ GET /search-results?search=%5C%22-alert%281%29%7D%2F%2F HTTP/2
 {"results":[],"searchTerm":"\\"-alert(1)}//"}
 ```
 
+<img width="1920" height="850" alt="final-req-res" src="https://github.com/user-attachments/assets/f47f156e-b11f-4d16-8d34-cf9166e78c30" />
