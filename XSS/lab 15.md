@@ -29,7 +29,7 @@ Then copied the tags for attack from [XSS Cheat Sheet](https://portswigger.net/w
 
 After the attack finished got some 200 responses.
 
-
+<img width="1920" height="848" alt="tag-pic" src="https://github.com/user-attachments/assets/e1af7220-51d3-4142-9ce6-63c6dcc32723" />
 
 From here I choose `xss` tag as it worked while testing a small payload in the site.
 
@@ -38,7 +38,7 @@ The payload is `<xss>test</xss>` and saw it actually reflected the `test`as resu
 https://0aa1009504814aa380c703c500b10062.web-security-academy.net/?search=%3Cxss%3Etest%3C/xss%3E
 ```
 
-
+<img width="1920" height="842" alt="tag-test" src="https://github.com/user-attachments/assets/bb1f15f5-f31d-41e2-bc1d-079abb3bf1ca" />
 
 In intruder sent this . And copied the events from xss cheat sheet and pasted in payload configuration.
 
