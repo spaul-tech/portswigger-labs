@@ -95,3 +95,4 @@ Now open `Go to exploit server` in the lab ,in `Body` part I used this code
 <img width="1920" height="842" alt="sending-final-payload" src="https://github.com/user-attachments/assets/e0af354b-b9ec-4cc9-ae95-c6d46ae6b583" />
 
 Then click `Store` and click `Deliver exploit to victim`, then lab will be solved.
+
