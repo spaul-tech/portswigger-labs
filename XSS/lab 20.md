@@ -2,7 +2,7 @@
 
 Posted a comment, saw the `Website` block is storing inside a `href` tag then it's going to `onclick` event.
 
-
+<img width="1000" height="700" alt="first-test" src="https://github.com/user-attachments/assets/9f0610d4-7463-456b-877e-4c4832c97a74" />
 
 Then tested by putting a backslash and a `'` , like I did in previous labs.  
 Gave `http://abc123\'` as input in website block.  
@@ -29,9 +29,9 @@ As we need the `'` to exploit we need to use decoded value so that backslash doe
 Gave `http://abc123&apos;` in website block.
 In Inspect tab it will not show the decoded string, to see the actual decoded string go to `Console` in DevTools and give this command to see it.
 
+<img width="1250" height="150" alt="decoded-value" src="https://github.com/user-attachments/assets/5f4b044a-bdbb-4744-ac6e-ffeaed8e3ada" />
 
-
-Now give this payload, we are actually giving `http://abc123'+alert(1)+'`
+Now gave this payload, we are actually giving `http://abc123'+alert(1)+'`
 ```text
 http://abc123&apos;+alert(1)+&apos;
 ```
